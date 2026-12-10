@@ -3,6 +3,8 @@
   "displayName": "Codex Commander",
   "version": "1.0.0",
   "description": "Orchestrate local OpenAI Codex CLI as a disciplined execution engineer under Antigravity's supervision, with structured JSON receipts and automatic 60% context compaction.",
+  "homepage": "https://github.com/bingbingchang/codex_commander",
+  "repository": "https://github.com/bingbingchang/codex_commander",
   "suggestedPrompts": [
     "Use Codex Commander to implement a focused refactor and verify with tests",
     "Dispatch an independent Codex code review of my uncommitted changes",

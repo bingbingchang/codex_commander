@@ -22,7 +22,7 @@
 ### 方式一：全局安装（所有项目生效，推荐）
 
 ```bash
-git clone <你的仓库URL> ~/.gemini/config/plugins/codex-commander
+git clone https://github.com/bingbingchang/codex_commander.git ~/.gemini/config/plugins/codex-commander
 ```
 
 安装完成后无需重启，Antigravity 在下一轮对话会自动加载插件；你也可以在 Antigravity 的 **Customizations / Plugins** 页面随时一键启用或停用 `Codex Commander`。
